@@ -2,6 +2,8 @@
 
 一个基于 **CAS 登录** 的南科大 **TIS 成绩查询脚本**：自动获取 `route/JSESSIONID`，按抓包流程请求成绩接口，终端格式化输出 **GPA 概览 + 成绩表**。
 
+本科生&研究生统一版由[@Frank](https://github.com/Heimao-c)完成，项目地址：[SUSTech-Grade-Fetcher](https://github.com/Heimao-c/SUSTech-Grade-Fetcher)
+
 ---
 
 现提供两个版本：
